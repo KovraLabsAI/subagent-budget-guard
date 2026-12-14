@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(pytest:*)", "Read"],
+    "deny": ["Read(./.env)"]
+  }
+}
