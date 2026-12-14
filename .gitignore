@@ -1,0 +1,21 @@
+# local work: venvs, caches
+.work/
+.venv/
+venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# secrets never go in this repo
+.env
+.env.*
+*.pem
+*.key
+
+# video production files stay out of the tool repo
+reel/
+reel-*/
