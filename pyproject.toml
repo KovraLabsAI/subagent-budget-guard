@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subagent-budget-guard"
+version = "0.1.0"
+description = "Pre-flight check that blocks runaway sub-agent fan-out (128 subagents, unbounded persistent loops) in AGENTS.md, .claude and .codex before an agent session starts."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Kovra Labs" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KovraLabsAI/subagent-budget-guard"
+
+[project.scripts]
+subagent-guard = "subagent_guard:main"
+
+[tool.setuptools]
+py-modules = ["subagent_guard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
