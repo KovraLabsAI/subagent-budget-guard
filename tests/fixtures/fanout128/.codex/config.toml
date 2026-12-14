@@ -1,0 +1,5 @@
+model = "example-model"
+
+# illustrative key name: the guard matches numeric keys by name pattern, not an official schema
+[agents]
+max_threads = 128
